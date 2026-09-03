@@ -1,3 +1,4 @@
 Invoke-WebRequest : The request was aborted: Could not create SSL/TLS secure channel. 
 
-To fix this simply do this command before trying to invoke a web request: **[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12**
+To fix this simply do this command before trying to invoke a web request: 
+**[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12**
