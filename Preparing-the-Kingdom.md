@@ -4,7 +4,7 @@ To fix this simply do this command before trying to invoke a web request:
 <br>
 **[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12**
 
-
+So The Full Commands would be::
 
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
