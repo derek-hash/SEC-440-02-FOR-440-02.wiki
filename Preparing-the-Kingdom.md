@@ -39,17 +39,6 @@ df-4 / Kali | Threat Actor | GOAD-kali | 10.2.10.193 | Kali Linux
 
 ---
 
-## 📖 Table of Contents
-
-- [[🗺️ Environment Overview](https://claude.ai/chat/1bd620fe-22f2-4f7c-b267-9a416e206fdc#%EF%B8%8F-environment-overview)](#️-environment-overview)
-- [[✅ Part 1 — VM Access Verification](https://claude.ai/chat/1bd620fe-22f2-4f7c-b267-9a416e206fdc#-part-1--vm-access-verification)](#-part-1--vm-access-verification)
-- [[🛰️ Part 2 — Sysmon Deployment](https://claude.ai/chat/1bd620fe-22f2-4f7c-b267-9a416e206fdc#%EF%B8%8F-part-2--sysmon-deployment)](#️-part-2--sysmon-deployment)
-- [[🦖 Part 3 — Velociraptor Server](https://claude.ai/chat/1bd620fe-22f2-4f7c-b267-9a416e206fdc#-part-3--velociraptor-server)](#-part-3--velociraptor-server)
-- [[🤖 Part 4 — Agent Deployment](https://claude.ai/chat/1bd620fe-22f2-4f7c-b267-9a416e206fdc#-part-4--agent-deployment)](#-part-4--agent-deployment)
-- [[🧰 Command Cheat Sheet](https://claude.ai/chat/1bd620fe-22f2-4f7c-b267-9a416e206fdc#-command-cheat-sheet)](#-command-cheat-sheet)
-- [[🐛 Gotchas & Lessons Learned](https://claude.ai/chat/1bd620fe-22f2-4f7c-b267-9a416e206fdc#-gotchas--lessons-learned)](#-gotchas--lessons-learned)
-
----
 
 ## 🗺️ Environment Overview
 
