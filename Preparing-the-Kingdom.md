@@ -8,17 +8,6 @@
 <img src="https://img.shields.io/badge/Agents-Troubleshooting-orange?style=for-the-badge" alt="Agents"></p>
 <p><strong>Author:</strong> Derek Aquino · <strong>Class:</strong> FA26 · <strong>Environment:</strong> GOAD (Game of Active Directory)</p>
 <hr>
-<h2>📖 Table of Contents</h2>
-<ul>
-<li><a href="https://claude.ai/chat/1bd620fe-22f2-4f7c-b267-9a416e206fdc#%EF%B8%8F-environment-overview">🗺️ Environment Overview</a></li>
-<li><a href="https://claude.ai/chat/1bd620fe-22f2-4f7c-b267-9a416e206fdc#-part-1--vm-access-verification">✅ Part 1 — VM Access Verification</a></li>
-<li><a href="https://claude.ai/chat/1bd620fe-22f2-4f7c-b267-9a416e206fdc#%EF%B8%8F-part-2--sysmon-deployment">🛰️ Part 2 — Sysmon Deployment</a></li>
-<li><a href="https://claude.ai/chat/1bd620fe-22f2-4f7c-b267-9a416e206fdc#-part-3--velociraptor-server">🦖 Part 3 — Velociraptor Server</a></li>
-<li><a href="https://claude.ai/chat/1bd620fe-22f2-4f7c-b267-9a416e206fdc#-part-4--agent-deployment">🤖 Part 4 — Agent Deployment</a></li>
-<li><a href="https://claude.ai/chat/1bd620fe-22f2-4f7c-b267-9a416e206fdc#-command-cheat-sheet">🧰 Command Cheat Sheet</a></li>
-<li><a href="https://claude.ai/chat/1bd620fe-22f2-4f7c-b267-9a416e206fdc#-gotchas--lessons-learned">🐛 Gotchas &amp; Lessons Learned</a></li>
-</ul>
-<hr>
 <h2>🗺️ Environment Overview</h2>
 
 Node | Role | Hostname | IP Address | OS
