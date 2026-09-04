@@ -1,14 +1,12 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body>&lt;div align="center"&gt;
-<h1>🏰 Preparing the Kingdom</h1>
+<!--StartFragment--><html><head></head><body><h1>🏰 Preparing the Kingdom</h1>
 <h3>FORSEC-440 — Threat Simulation and Hunting | Lab 1</h3>
 <p><img src="https://img.shields.io/badge/Status-In%20Progress-yellow?style=for-the-badge" alt="Status">
 <img src="https://img.shields.io/badge/Sysmon-Deployed-success?style=for-the-badge&amp;logo=windows" alt="Sysmon">
 <img src="https://img.shields.io/badge/Velociraptor-Server%20Online-success?style=for-the-badge" alt="Velociraptor">
 <img src="https://img.shields.io/badge/Agents-Troubleshooting-orange?style=for-the-badge" alt="Agents"></p>
 <p><strong>Author:</strong> Derek Aquino · <strong>Class:</strong> FA26 · <strong>Environment:</strong> GOAD (Game of Active Directory)</p>
-&lt;/div&gt;
 <hr>
 <h2>📖 Table of Contents</h2>
 <ul>
@@ -37,13 +35,10 @@ df-4 / Kali | Threat Actor | GOAD-kali | 10.2.10.193 | Kali Linux
 
 
 <hr>
-&lt;div align="center"&gt;
-<p><em>Lab journal — FORSEC-440, Fall 2026</em></p>
-&lt;/div&gt;</body></html><!--EndFragment-->
+<hr>
+<p><em>Lab journal — FORSEC-440, Fall 2026</em></p></body></html><!--EndFragment-->
 </body>
-</html><div align="center">
-
-# 🏰 Preparing the Kingdom
+</html># 🏰 Preparing the Kingdom
 ### FORSEC-440 — Threat Simulation and Hunting | Lab 1
 
 ![Status](https://img.shields.io/badge/Status-In%20Progress-yellow?style=for-the-badge)
@@ -52,8 +47,6 @@ df-4 / Kali | Threat Actor | GOAD-kali | 10.2.10.193 | Kali Linux
 ![Agents](https://img.shields.io/badge/Agents-Troubleshooting-orange?style=for-the-badge)
 
 **Author:** Derek Aquino · **Class:** FA26 · **Environment:** GOAD (Game of Active Directory)
-
-</div>
 
 ---
 
@@ -319,8 +312,6 @@ python3 -m http.server 8080
 
 ---
 
-<div align="center">
+---
 
 *Lab journal — FORSEC-440, Fall 2026*
-
-</div>
